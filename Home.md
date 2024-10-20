@@ -12,3 +12,12 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 1) git add .
 2) git commit -m "Kommentar der Änderungen"
 3) git push origin name_des_aktuellen_branches
+
+
+### Merge Feature in Usecase Branch
+
+1. `git checkout usecase1`
+2. `git pull origin usecase1`
+3. `git merge ricarda-lp`
+4. `git commit -m "Merge ricarda-lp branch into usecase1"`
+5. `git push origin usecase1`
