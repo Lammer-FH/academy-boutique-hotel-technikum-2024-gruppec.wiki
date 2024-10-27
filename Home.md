@@ -1,9 +1,9 @@
 Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 
-###Repo clonen###
+### Repo clonen ###
 `git clone https://...`
 
-###Starten der Umgebung###
+### Starten der Umgebung ###
 `npm run dev` = das Vue Projekt im Browser starten
 
 ### aktuelle Version holen ###
