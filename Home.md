@@ -24,3 +24,5 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 3. `git merge ricarda-lp`
 4. `git commit -m "Merge ricarda-lp branch into usecase1"`
 5. `git push origin usecase1`
+
+## Benennung
