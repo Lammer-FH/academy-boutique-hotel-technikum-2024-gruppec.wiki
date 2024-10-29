@@ -27,7 +27,7 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 
 ## Benennung Branches
 
-feature/name zb: pagination/marina oder change-colors/tamrara
+feature/name zb: pagination/marina oder change-colors/tamara
 
 auf Englisch
 
