@@ -27,10 +27,12 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 
 ## Benennung Branches
 
-feature/name zb: pagination/marina oder change-colors/tamara
+component/name zb: pagination/marina oder change-colors/tamara
 
 auf Englisch
 
 ### Commits
 
 auf Deutsch ;-)
+
+Wir commiten/pushen einzelne Komponenten und nicht alle files. Jemand muss einen eigenen Branch generieren, um die Komponenten einzubinden. 
