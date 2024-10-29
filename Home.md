@@ -30,3 +30,7 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 feature/name zb: pagination/marina oder change-colors/tamrara
 
 auf Englisch
+
+###Commits
+
+auf Deutsch ;-)
