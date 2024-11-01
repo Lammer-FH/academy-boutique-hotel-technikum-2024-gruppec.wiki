@@ -9,7 +9,7 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 ### aktuelle Version holen ###
 
 - `git fetch origin`
-- `git merke origin/zB use case1` 
+- `git merge origin/zB use case1` 
 
 ### Änderungen commiten ###
 1) `git add .`
