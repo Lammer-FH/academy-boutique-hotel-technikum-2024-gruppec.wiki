@@ -45,4 +45,4 @@ auf Englisch
 auf Deutsch ;-)
 
 Wir commiten/pushen einzelne Komponenten und nicht alle files. Jemand muss einen eigenen Branch generieren, um die Komponenten einzubinden. 
-* Beitrag vom 03.11.24 (Tamara): Einzelne files pushen hat bei mir nicht einwandfrei funktioniert, evtl. etwas falsch gemacht? 
+
