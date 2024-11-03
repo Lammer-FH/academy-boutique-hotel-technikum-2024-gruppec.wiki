@@ -19,7 +19,7 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 ### Änderungen commiten ###
 1) `git add .`
 2) `git commit -m "Kommentar der Änderungen"` Tipp: keine Sonderzeichen verwenden wie % & $ 
-3) `git push origin name_des_aktuellen_branches`
+3) `git push origin name_des_aktuellen_übergeordneten_branches`
 
 
 ### Merge Feature in Usecase Branch
@@ -35,6 +35,10 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 component/name zb: pagination/marina oder change-colors/tamara
 
 auf Englisch
+
+-> Main = primärer branch
+-> UsecaseXY = sekundärer Branch
+-> Feature/name = tertiärer Branch
 
 ### Commits
 
