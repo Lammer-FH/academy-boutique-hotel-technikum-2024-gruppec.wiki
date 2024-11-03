@@ -36,9 +36,9 @@ component/name zb: pagination/marina oder change-colors/tamara
 
 auf Englisch
 
--> Main = primärer branch
--> UsecaseXY = sekundärer Branch
--> Feature/name = tertiärer Branch
+* Main = primärer branch
+* UsecaseXY = sekundärer Branch
+* Feature/name = tertiärer Branch
 
 ### Commits
 
