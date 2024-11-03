@@ -11,6 +11,11 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 - `git fetch origin`
 - `git merge origin/zB use case1` 
 
+### Neuen Zweig erstellen ###
+
+- `git checkout <ausgangsbranch>`
+- `git checkout -b <neuer-branch-name>
+
 ### Änderungen commiten ###
 1) `git add .`
 2) `git commit -m "Kommentar der Änderungen"` Tipp: keine Sonderzeichen verwenden wie % & $ 
