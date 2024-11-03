@@ -14,7 +14,7 @@ Welcome to the academy-boutique-hotel-technikum-2024-gruppec wiki!
 ### Neuen Zweig erstellen ###
 
 - `git checkout <ausgangsbranch>`
-- `git checkout -b <neuer-branch-name>
+- `git checkout -b <neuer-branch-name>`
 
 ### Änderungen commiten ###
 1) `git add .`
