@@ -29,7 +29,7 @@ Feature-branch = teritärer Branch", also derived from auf dem ich arbeite!
 ### Merge Feature in Usecase Branch
 
 1. `git checkout usecase1`
-2. `git pull origin usecase1`
+2. `git pull origin usecase1` prüfen ob usecase1 aktuell ist
 3. `git merge ricarda-lp`
 4. `git commit -m "Merge ricarda-lp branch into usecase1"`
 5. `git push origin usecase1`
